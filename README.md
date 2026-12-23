@@ -147,3 +147,15 @@ Copyright (c) 2025 jwalitha-0307
 ## Contact
 
 If you encounter bugs or want features, open an issue in the repository or contact the maintainer: jwalitha-0307.
+
+---
+
+## Project Contributors
+
+This tool was developed as a collaborative
+academic bioinformatics project.
+
+- [Praneetha Muppana](https://github.com/praneethamuppana)
+- [Jwalitha](https://github.com/jwalitha-0307)
+
+Original repository: [SeqLogo](https://github.com/jwalitha-0307/Seqlogo)
